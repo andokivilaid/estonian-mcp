@@ -1,4 +1,4 @@
-date,tool_calls_total,mcp_requests,total_requests,sessions_total
+date,tool_calls_total,mcp_requests,total_requests,sessions_total,client_requests
 2026-06-04,29,7940,26566
 2026-06-05,74,9087,30003
 2026-06-06,123,10335,33671
@@ -28,3 +28,4 @@ date,tool_calls_total,mcp_requests,total_requests,sessions_total
 2026-06-30,3386,69500,159418,3530
 2026-07-01,3506,71744,164672,3906
 2026-07-02,3592,74777,170726,4399
+2026-12-30,223195,2064688,8893938,450014,2248817
